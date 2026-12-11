@@ -469,7 +469,7 @@ button {
     width: 280px;
     height: 280px;
     margin: 0 auto;
-    border-radius: 28px;
+    border-radius: 50%;
     padding: 6px;
     background: linear-gradient(135deg, var(--accent), var(--accent-secondary));
     box-shadow: var(--shadow-lg);
@@ -479,7 +479,7 @@ button {
     width: 100%;
     height: 100%;
     object-fit: cover;
-    border-radius: 22px;
+    border-radius: 50%;
     background-color: var(--bg-card);
 }
 
@@ -487,7 +487,7 @@ button {
     display: none;
     width: 100%;
     height: 100%;
-    border-radius: 22px;
+    border-radius: 50%;
     background-color: var(--bg-card);
     color: var(--accent);
     font-size: 4rem;
@@ -592,6 +592,23 @@ button {
 .skill-card p {
     font-size: 0.94rem;
     color: var(--text-secondary);
+    margin-bottom: 18px;
+}
+
+.skill-pills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.skill-pills span {
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    padding: 4px 10px;
+    border-radius: 999px;
+    background-color: var(--bg-secondary);
+    color: var(--text-secondary);
+    border: 1px solid var(--border-color);
 }
 
 /* =========================================================
@@ -713,6 +730,9 @@ button {
 .education-timeline {
     max-width: 860px;
     margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
 }
 
 .education-card {
@@ -858,6 +878,52 @@ button {
 
 .copy-btn:hover {
     border-color: var(--border-hover);
+    color: var(--accent);
+}
+
+.social-connect {
+    margin-top: 24px;
+}
+
+.social-connect-label {
+    display: block;
+    font-family: var(--font-mono);
+    font-size: 0.78rem;
+    color: var(--text-muted);
+    margin-bottom: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+}
+
+.social-links-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.social-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 15px;
+    border-radius: var(--radius-sm);
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-color);
+    font-size: 0.88rem;
+    font-weight: 600;
+    color: var(--text-primary);
+    transition: all var(--transition);
+}
+
+.social-pill svg {
+    width: 16px;
+    height: 16px;
+    color: var(--accent);
+}
+
+.social-pill:hover {
+    border-color: var(--border-hover);
+    transform: translateY(-2px);
     color: var(--accent);
 }
 

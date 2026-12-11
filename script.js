@@ -139,22 +139,24 @@ document.addEventListener("keydown", (event) => {
 
 
 /* =========================================================
-   COPY EMAIL TO CLIPBOARD
+   COPY TO CLIPBOARD (PHONE & EMAIL)
 ========================================================= */
 
-const copyEmailBtn = document.getElementById("copy-email-btn");
+const copyButtons = document.querySelectorAll(".copy-btn[data-copy]");
 
-copyEmailBtn.addEventListener("click", async () => {
-    const email = copyEmailBtn.dataset.copy;
-    try {
-        await navigator.clipboard.writeText(email);
-        copyEmailBtn.textContent = "Copied!";
-        setTimeout(() => {
-            copyEmailBtn.textContent = "Copy";
-        }, 2000);
-    } catch {
-        copyEmailBtn.textContent = "Failed";
-    }
+copyButtons.forEach((btn) => {
+    btn.addEventListener("click", async () => {
+        const value = btn.dataset.copy;
+        try {
+            await navigator.clipboard.writeText(value);
+            btn.textContent = "Copied!";
+            setTimeout(() => {
+                btn.textContent = "Copy";
+            }, 2000);
+        } catch {
+            btn.textContent = "Failed";
+        }
+    });
 });
 
 
