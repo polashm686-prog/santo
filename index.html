@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio of Sahriar Najim Santo — Software Engineering student at Daffodil International University, specializing in web development, Java OOP, and system design.">
+    <meta name="author" content="Sahriar Najim Santo">
+
+    <!-- Open Graph / Social Sharing Meta Tags -->
+    <meta property="og:title" content="Sahriar Najim Santo | Software Engineering Portfolio">
+    <meta property="og:description" content="Software Engineering student passionate about web technologies, Java OOP, and system analysis.">
+    <meta property="og:type" content="website">
+
+    <title>Sahriar Najim Santo | Software Engineer Portfolio</title>
+
+    <!-- Google Fonts: Plus Jakarta Sans & JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
+    <!-- ==================== NAVIGATION ==================== -->
+    <header class="site-header" id="site-header">
+        <nav class="navbar container" aria-label="Primary Navigation">
+            <a href="#home" class="logo">
+                Santo<span>.</span>
+            </a>
+
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#education" class="nav-link">Education</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <button
+                    class="theme-toggle"
+                    id="theme-toggle"
+                    type="button"
+                    aria-label="Toggle color theme"
+                    title="Switch light/dark theme"
+                >
+                    <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <circle cx="12" cy="12" r="5"></circle>
+                        <line x1="12" y1="1" x2="12" y2="3"></line>
+                        <line x1="12" y1="21" x2="12" y2="23"></line>
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                        <line x1="1" y1="12" x2="3" y2="12"></line>
+                        <line x1="21" y1="12" x2="23" y2="12"></line>
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                    </svg>
+                    <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                    </svg>
+                </button>
+
+                <a href="#contact" class="btn btn-sm btn-primary nav-cta">Let's Talk</a>
+
+                <button
+                    class="menu-toggle"
+                    id="menu-toggle"
+                    type="button"
+                    aria-label="Open navigation menu"
+                    aria-expanded="false"
+                    aria-controls="nav-links"
+                >
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- ==================== HERO ==================== -->
+        <section id="home" class="hero">
+            <div class="hero-glow" aria-hidden="true"></div>
+            <div class="container hero-content reveal">
+                <div class="status-badge">
+                    <span class="status-dot" aria-hidden="true"></span>
+                    Open to Internships &amp; Collaborations
+                </div>
+
+                <h1>
+                    Hi, I'm <span class="gradient-text">Sahriar Najim Santo</span>
+                </h1>
+
+                <p class="hero-role">
+                    Software Engineering Student &amp; Web Developer
+                </p>
+
+                <p class="hero-description">
+                    I design and build clean, structured software and responsive web experiences.
+                    Currently pursuing my BSc in Software Engineering at Daffodil International University,
+                    focused on turning real-world problems into reliable digital solutions.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">
+                        View My Work
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <line x1="5" y1="12" x2="19" y2="12"></line>
+                            <polyline points="12 5 19 12 12 19"></polyline>
+                        </svg>
+                    </a>
+                    <a href="#contact" class="btn btn-secondary">
+                        Contact Me
+                    </a>
+                </div>
+
+                <div class="hero-meta">
+                    <a href="mailto:santo242-35-444@diu.edu.bd" class="meta-link" title="Send Email">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                            <polyline points="22,6 12,13 2,6"></polyline>
+                        </svg>
+                        santo242-35-444@diu.edu.bd
+                    </a>
+                    <span class="meta-divider" aria-hidden="true">•</span>
+                    <span class="meta-text">Dhaka, Bangladesh</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== ABOUT ==================== -->
+        <section id="about" class="section">
+            <div class="container">
+                <div class="section-heading reveal">
+                    <span class="eyebrow">01 / ABOUT ME</span>
+                    <h2>Building with clarity and purpose</h2>
+                </div>
+
+                <div class="about-grid">
+                    <div class="about-image-wrap reveal">
+                        <div class="profile-frame">
+                            <img
+                                class="profile-img"
+                                src="image/profile.jpg"
+                                alt="Sahriar Najim Santo"
+                                onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+                            >
+                            <div class="profile-fallback" aria-hidden="true">SN</div>
+                        </div>
+                    </div>
+
+                    <div class="about-content reveal">
+                        <h3>Software Engineering Student at Daffodil International University</h3>
+                        <p>
+                            I'm Sahriar Najim Santo, an undergraduate Software Engineering student passionate
+                            about software architecture, system analysis, and modern web development.
+                        </p>
+                        <p>
+                            I enjoy breaking down complex problems into clean, maintainable components—whether
+                            that means designing object-oriented applications in Java, structuring algorithms in C,
+                            or crafting responsive, accessible interfaces on the web.
+                        </p>
+
+                        <div class="about-highlights">
+                            <div class="highlight-item">
+                                <span class="highlight-label">Degree</span>
+                                <span class="highlight-value">BSc in Software Engineering</span>
+                            </div>
+                            <div class="highlight-item">
+                                <span class="highlight-label">University</span>
+                                <span class="highlight-value">Daffodil International University</span>
+                            </div>
+                            <div class="highlight-item">
+                                <span class="highlight-label">Focus Areas</span>
+                                <span class="highlight-value">Web Development, Java OOP &amp; System Design</span>
+                            </div>
+                            <div class="highlight-item">
+                                <span class="highlight-label">Location</span>
+                                <span class="highlight-value">Dhaka, Bangladesh</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== SKILLS ==================== -->
+        <section id="skills" class="section section-alt">
+            <div class="container">
+                <div class="section-heading reveal">
+                    <span class="eyebrow">02 / TECHNICAL SKILLS</span>
+                    <h2>Technologies &amp; Core Competencies</h2>
+                    <p class="section-subtitle">
+                        A growing toolkit spanning web fundamentals, object-oriented programming, and software design.
+                    </p>
+                </div>
+
+                <div class="skills-grid">
+                    <article class="skill-card reveal">
+                        <div class="skill-card-top">
+                            <span class="skill-tag">Frontend</span>
+                            <span class="skill-index">01</span>
+                        </div>
+                        <h3>HTML5</h3>
+                        <p>Writing semantic, accessible, and SEO-friendly markup for structured web applications.</p>
+                    </article>
+
+                    <article class="skill-card reveal">
+                        <div class="skill-card-top">
+                            <span class="skill-tag">Frontend</span>
+                            <span class="skill-index">02</span>
+                        </div>
+                        <h3>CSS3</h3>
+                        <p>Building responsive layouts with Flexbox, CSS Grid, custom properties, and clean visual hierarchy.</p>
+                    </article>
+
+                    <article class="skill-card reveal">
+                        <div class="skill-card-top">
+                            <span class="skill-tag">Frontend</span>
+                            <span class="skill-index">03</span>
+                        </div>
+                        <h3>JavaScript</h3>
+                        <p>Adding interactivity, DOM manipulation, asynchronous form handling, and dynamic UI behavior.</p>
+                    </article>
+
+                    <article class="skill-card reveal">
+                        <div class="skill-card-top">
+                            <span class="skill-tag">Backend / OOP</span>
+                            <span class="skill-index">04</span>
+                        </div>
+                        <h3>Java</h3>
+                        <p>Designing modular applications using object-oriented principles, classes, and structured logic.</p>
+                    </article>
+
+                    <article class="skill-card reveal">
+                        <div class="skill-card-top">
+                            <span class="skill-tag">Core CS</span>
+                            <span class="skill-index">05</span>
+                        </div>
+                        <h3>C Programming</h3>
+                        <p>Strong foundation in structured programming, functions, arrays, pointers, and core algorithms.</p>
+                    </article>
+
+                    <article class="skill-card reveal">
+                        <div class="skill-card-top">
+                            <span class="skill-tag">Engineering</span>
+                            <span class="skill-index">06</span>
+                        </div>
+                        <h3>System Analysis</h3>
+                        <p>Gathering software requirements, modeling workflows, and designing cohesive system architectures.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== PROJECTS ==================== -->
+        <section id="projects" class="section">
+            <div class="container">
+                <div class="section-heading reveal">
+                    <span class="eyebrow">03 / SELECTED WORK</span>
+                    <h2>Featured Projects</h2>
+                    <p class="section-subtitle">
+                        Academic and personal projects demonstrating problem-solving, software design, and web development.
+                    </p>
+                </div>
+
+                <div class="projects-grid">
+                    <!-- Project 1 -->
+                    <article class="project-card reveal">
+                        <div class="project-header">
+                            <span class="project-category">Desktop / OOP</span>
+                            <span class="project-num">01</span>
+                        </div>
+                        <h3>Food Ordering System</h3>
+                        <p>
+                            A Java-based ordering system built to manage menu items, customer details,
+                            order processing, and itemized billing summaries.
+                        </p>
+                        <div class="project-tags">
+                            <span>Java</span>
+                            <span>OOP</span>
+                            <span>System Logic</span>
+                        </div>
+                        <div class="project-footer">
+                            <button
+                                type="button"
+                                class="project-detail-btn"
+                                data-title="Food Ordering System"
+                                data-category="Desktop / OOP Application"
+                                data-description="A structured Java application built around Object-Oriented Programming principles. It handles menu catalog management, customer input validation, order item aggregation, and automated receipt/summary generation."
+                                data-stack="Java, Object-Oriented Programming, Data Structures"
+                            >
+                                View Details
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <line x1="7" y1="17" x2="17" y2="7"></line>
+                                    <polyline points="7 7 17 7 17 17"></polyline>
+                                </svg>
+                            </button>
+                        </div>
+                    </article>
+
+                    <!-- Project 2 -->
+                    <article class="project-card reveal">
+                        <div class="project-header">
+                            <span class="project-category">System Design</span>
+                            <span class="project-num">02</span>
+                        </div>
+                        <h3>FarmFusion</h3>
+                        <p>
+                            A smart agriculture platform concept designed to empower farmers with crop
+                            recommendations, plant disease detection, and data-driven insights.
+                        </p>
+                        <div class="project-tags">
+                            <span>Software Design</span>
+                            <span>AI Concept</span>
+                            <span>System Analysis</span>
+                        </div>
+                        <div class="project-footer">
+                            <button
+                                type="button"
+                                class="project-detail-btn"
+                                data-title="FarmFusion"
+                                data-category="Smart Agriculture System Concept"
+                                data-description="FarmFusion is a software engineering design project aimed at modernizing local farming workflows. It outlines requirements and architecture for automated crop suitability recommendations, early plant disease identification, and actionable agricultural analytics."
+                                data-stack="System Analysis, Software Architecture, AI Concept"
+                            >
+                                View Details
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <line x1="7" y1="17" x2="17" y2="7"></line>
+                                    <polyline points="7 7 17 7 17 17"></polyline>
+                                </svg>
+                            </button>
+                        </div>
+                    </article>
+
+                    <!-- Project 3 -->
+                    <article class="project-card reveal">
+                        <div class="project-header">
+                            <span class="project-category">Web Development</span>
+                            <span class="project-num">03</span>
+                        </div>
+                        <h3>Personal Portfolio</h3>
+                        <p>
+                            A responsive, theme-aware developer portfolio engineered with semantic HTML,
+                            modern CSS Grid/Flexbox, and vanilla JavaScript.
+                        </p>
+                        <div class="project-tags">
+                            <span>HTML5</span>
+                            <span>CSS3</span>
+                            <span>JavaScript</span>
+                        </div>
+                        <div class="project-footer">
+                            <button
+                                type="button"
+                                class="project-detail-btn"
+                                data-title="Personal Portfolio"
+                                data-category="Responsive Web Application"
+                                data-description="Designed and built from scratch with zero framework overhead for fast loading and universal hosting. Features dark/light mode persistence, scroll-reveal animations, interactive project previews, and an asynchronous FormSubmit contact integration."
+                                data-stack="HTML5, CSS3, Vanilla JavaScript, FormSubmit API"
+                            >
+                                View Details
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <line x1="7" y1="17" x2="17" y2="7"></line>
+                                    <polyline points="7 7 17 7 17 17"></polyline>
+                                </svg>
+                            </button>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== EDUCATION ==================== -->
+        <section id="education" class="section section-alt">
+            <div class="container">
+                <div class="section-heading reveal">
+                    <span class="eyebrow">04 / EDUCATION</span>
+                    <h2>Academic Background</h2>
+                </div>
+
+                <div class="education-timeline">
+                    <article class="education-card reveal">
+                        <div class="education-badge">Present</div>
+                        <div class="education-body">
+                            <h3>BSc in Software Engineering</h3>
+                            <p class="education-org">Daffodil International University (DIU)</p>
+                            <p class="education-desc">
+                                Pursuing an undergraduate degree in Software Engineering with hands-on focus
+                                in Object-Oriented Programming, System Analysis &amp; Design, Structured Programming,
+                                and Desktop &amp; Web Application Development.
+                            </p>
+                            <div class="course-pills">
+                                <span>Object-Oriented Programming</span>
+                                <span>System Analysis &amp; Design</span>
+                                <span>Desktop &amp; Web Programming</span>
+                                <span>Structured Programming (C)</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== CONTACT ==================== -->
+        <section id="contact" class="section">
+            <div class="container">
+                <div class="section-heading reveal">
+                    <span class="eyebrow">05 / GET IN TOUCH</span>
+                    <h2>Let's work together</h2>
+                    <p class="section-subtitle">
+                        Have an internship opportunity, project idea, or question? Send me a message directly.
+                    </p>
+                </div>
+
+                <div class="contact-grid">
+                    <div class="contact-info reveal">
+                        <h3>Contact Information</h3>
+                        <p>
+                            I'm always open to discussing software engineering projects, collaborations,
+                            or entry-level opportunities.
+                        </p>
+
+                        <div class="contact-cards">
+                            <div class="contact-item">
+                                <div class="contact-icon" aria-hidden="true">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                                        <polyline points="22,6 12,13 2,6"></polyline>
+                                    </svg>
+                                </div>
+                                <div class="contact-item-text">
+                                    <span class="contact-label">Email</span>
+                                    <a href="mailto:santo242-35-444@diu.edu.bd" class="contact-value">
+                                        santo242-35-444@diu.edu.bd
+                                    </a>
+                                </div>
+                                <button
+                                    type="button"
+                                    class="copy-btn"
+                                    id="copy-email-btn"
+                                    data-copy="santo242-35-444@diu.edu.bd"
+                                    title="Copy email address"
+                                >
+                                    Copy
+                                </button>
+                            </div>
+
+                            <div class="contact-item">
+                                <div class="contact-icon" aria-hidden="true">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                                        <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+                                    </svg>
+                                </div>
+                                <div class="contact-item-text">
+                                    <span class="contact-label">University</span>
+                                    <span class="contact-value">Daffodil International University</span>
+                                </div>
+                            </div>
+
+                            <div class="contact-item">
+                                <div class="contact-icon" aria-hidden="true">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                        <circle cx="12" cy="10" r="3"></circle>
+                                    </svg>
+                                </div>
+                                <div class="contact-item-text">
+                                    <span class="contact-label">Location</span>
+                                    <span class="contact-value">Dhaka, Bangladesh</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact-form-wrap reveal">
+                        <form
+                            id="contact-form"
+                            action="https://formsubmit.co/ajax/santo242-35-444@diu.edu.bd"
+                            method="POST"
+                        >
+                            <!-- FormSubmit configuration -->
+                            <input type="hidden" name="_subject" value="New Portfolio Message from Visitor">
+                            <input type="hidden" name="_captcha" value="false">
+
+                            <div class="form-group">
+                                <label for="name">Your Name</label>
+                                <input
+                                    type="text"
+                                    id="name"
+                                    name="name"
+                                    placeholder="John Doe"
+                                    required
+                                >
+                            </div>
+
+                            <div class="form-group">
+                                <label for="email">Your Email</label>
+                                <input
+                                    type="email"
+                                    id="email"
+                                    name="email"
+                                    placeholder="john@example.com"
+                                    required
+                                >
+                            </div>
+
+                            <div class="form-group">
+                                <label for="message">Message</label>
+                                <textarea
+                                    id="message"
+                                    name="message"
+                                    rows="5"
+                                    placeholder="Tell me about your project or opportunity..."
+                                    required
+                                ></textarea>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary submit-btn" id="submit-btn">
+                                Send Message
+                            </button>
+
+                            <p id="form-status" role="status" aria-live="polite"></p>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ==================== PROJECT DETAILS MODAL ==================== -->
+    <div class="modal-overlay" id="project-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+        <div class="modal-card">
+            <button type="button" class="modal-close" id="modal-close" aria-label="Close modal">
+                &times;
+            </button>
+            <span class="modal-category" id="modal-category"></span>
+            <h3 id="modal-title"></h3>
+            <p class="modal-description" id="modal-description"></p>
+            <div class="modal-stack">
+                <strong>Tech &amp; Concepts:</strong>
+                <span id="modal-stack"></span>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <p>&copy; <span id="current-year">2026</span> Sahriar Najim Santo. All rights reserved.</p>
+            <a href="#home" class="back-to-top">Back to top &uarr;</a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
